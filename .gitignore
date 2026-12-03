@@ -1,0 +1,37 @@
+# Environment & Secrets (NEVER commit API keys!)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging / Build Artifacts
+*.egg-info/
+*.egg
+build/
+dist/
+wheels/
+
+# macOS / OS & IDE Files
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+.vscode/
+.idea/
